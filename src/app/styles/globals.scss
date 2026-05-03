@@ -1,0 +1,44 @@
+:root {
+  --color-background: #f6f8fb;
+  --color-surface: #ffffff;
+  --color-surface-strong: #eff3f8;
+  --color-text: #172033;
+  --color-muted: #65748b;
+  --color-border: #d9e1ec;
+  --color-accent: #e43f5a;
+  --color-accent-strong: #c9213f;
+  --shadow-card: 0 18px 36px rgba(34, 45, 67, 0.1);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--color-background);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--color-text);
+  background:
+    linear-gradient(180deg, rgba(228, 63, 90, 0.09), rgba(246, 248, 251, 0) 360px),
+    var(--color-background);
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}

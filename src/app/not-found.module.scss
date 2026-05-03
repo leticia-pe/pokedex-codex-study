@@ -1,0 +1,30 @@
+.notFound {
+  width: min(640px, calc(100% - 32px));
+  min-height: 100vh;
+  margin: 0 auto;
+  display: grid;
+  place-content: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.eyebrow {
+  margin: 0;
+  color: var(--color-accent);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+}
+
+.notFound h1,
+.notFound p {
+  margin: 0;
+}
+
+.link {
+  justify-self: center;
+  margin-top: 8px;
+  color: var(--color-text);
+  font-weight: 800;
+  text-decoration: none;
+  border-bottom: 2px solid var(--color-accent);
+}
